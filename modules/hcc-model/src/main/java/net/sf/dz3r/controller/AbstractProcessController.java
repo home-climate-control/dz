@@ -133,7 +133,7 @@ public abstract class AbstractProcessController<I, O, P> implements ProcessContr
                     // https://github.com/home-climate-control/dz/issues/340
                     // This bug existed for too long to rock the boat right now and is intertwined with others;
                     // need to collect logs before deciding on course of action
-                    new IllegalArgumentException("call stack"));
+                    new IllegalArgumentException("call stack - information only, not thrown"));
         }
 
         this.pv = pv;
