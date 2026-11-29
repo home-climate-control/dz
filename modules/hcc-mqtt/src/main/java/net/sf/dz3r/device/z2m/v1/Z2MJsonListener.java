@@ -133,7 +133,7 @@ public class Z2MJsonListener implements Addressable<MqttEndpoint>, SignalSource<
                             signal.timestamp(),
                             null,
                             signal.payload(),
-                            signal.status(),
+                            Signal.Status.FAILURE_TOTAL,
                             new IllegalStateException("Stale MQTT sensor value, lag (" + lag + ") is more than allowed (" + MAX_LAG + ")"));
                 }
             }
